@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>الغزال كلين | خدمات التنظيف في الإمارات</title>
+  <meta name="description" content="الغزال كلين لخدمات تنظيف المنازل والكنب والمجالس والسجاد والستائر والخزانات والتعقيم ومكافحة الحشرات في الإمارات.">
+  <meta name="theme-color" content="#176b43">
+
+  <!-- TikTok Pixel: Base Code -->
+  <script>
+  !function (w, d, t) {
+    w.TiktokAnalyticsObject = t;
+    var ttq = w[t] = w[t] || [];
+    ttq.methods = [
+      "page", "track", "identify", "instances",
+      "debug", "on", "off", "once", "ready",
+      "alias", "group", "enableCookie",
+      "disableCookie"
+    ];
+    ttq.setAndDefer = function (t, e) {
+      t[e] = function () {
+        t.push([e].concat(Array.prototype.slice.call(arguments)));
+      };
+    };
+    for (var i = 0; i < ttq.methods.length; i++) {
+      ttq.setAndDefer(ttq, ttq.methods[i]);
+    }
+    ttq.instance = function (t) {
+      var e = ttq._i[t] || [];
+      for (var n = 0; n < ttq.methods.length; n++) {
+        ttq.setAndDefer(e, ttq.methods[n]);
+      }
+      return e;
+    };
+    ttq.load = function (e, n) {
+      var r = "https://analytics.tiktok.com/i18n/pixel/events.js";
+      ttq._i = ttq._i || {};
+      ttq._i[e] = [];
+      ttq._i[e]._u = r;
+      ttq._t = ttq._t || {};
+      ttq._t[e] = +new Date();
+      ttq._o = ttq._o || {};
+      ttq._o[e] = n || {};
+
+      var o = document.createElement("script");
+      o.type = "text/javascript";
+      o.async = true;
+      o.src = r + "?sdkid=" + e + "&lib=" + t;
+
+      var s = document.getElementsByTagName("script")[0];
+      s.parentNode.insertBefore(o, s);
+    };
+
+    ttq.load("DCEOGH3C77U6BB1Q3MKG");
+    ttq.page();
+  }(window, document, "ttq");
+  </script>
+  <!-- End TikTok Pixel -->
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Tahoma, sans-serif;
+      background: #f7faf7;
+      color: #24352b;
+      line-height: 1.8;
+    }
+
+    header {
+      background: #176b43;
+      color: #fff;
+      padding: 35px 16px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 32px;
+      margin: 0 0 8px;
+    }
+
+    header p {
+      margin: 0;
+    }
+
+    main {
+      max-width: 900px;
+      margin: auto;
+      padding: 25px 16px;
+      text-align: center;
+    }
+
+    .intro {
+      background: #fff;
+      border-radius: 16px;
+      padding: 24px 15px;
+      box-shadow: 0 3px 15px #0000000a;
+    }
+
+    .intro h2 {
+      color: #176b43;
+      margin-top: 0;
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+      margin: 25px 0;
+    }
+
+    .service {
+      background: #fff;
+      border: 1px solid #dce9df;
+      border-radius: 13px;
+      padding: 18px 8px;
+      font-size: 17px;
+    }
+
+    .service span {
+      display: block;
+      font-size: 30px;
+      margin-bottom: 5px;
+    }
+
+    .contact-section {
+      background: #e9f3eb;
+      border-radius: 16px;
+      padding: 24px 12px;
+    }
+
+    .contact-section h2 {
+      margin-top: 0;
+      color: #176b43;
+    }
+
+    .contact-btn {
+      display: inline-block;
+      margin: 8px 4px;
+      padding: 12px 22px;
+      border-radius: 30px;
+      text-decoration: none;
+      color: #fff;
+      font-size: 17px;
+      font-weight: bold;
+    }
+
+    .whatsapp {
+      background: #20bd62;
+    }
+
+    .phone {
+      background: #176b43;
+    }
+
+    footer {
+      background: #176b43;
+      color: #fff;
+      text-align: center;
+      padding: 18px 10px;
+      margin-top: 25px;
+    }
+
+    footer p {
+      margin: 4px;
+    }
+
+    @media (max-width: 480px) {
+      header h1 {
+        font-size: 26px;
+      }
+
+      .services {
+        grid-template-columns: 1fr;
+      }
+
+      .contact-btn {
+        display: block;
+        margin: 12px auto;
+        max-width: 290px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>الغزال كلين</h1>
+    <p>لخدمات التنظيف والتعقيم في الإمارات</p>
+  </header>
+
+  <main>
+    <section class="intro">
+      <h2>النظافة والراحة تبدأ مع الغزال كلين</h2>
+      <p>
+        نقدم خدمات تنظيف المنازل والكنب والمجالس والسجاد
+        والستائر والخزانات، بالإضافة إلى التعقيم ومكافحة الحشرات.
+      </p>
+      <p>تواصل معنا لمعرفة التفاصيل والحجز.</p>
+    </section>
+
+    <h2>خدماتنا</h2>
+
+    <section class="services">
+      <div class="service">
+        <span>🛋️</span>
+        تنظيف الكنب والمجالس
+      </div>
+
+      <div class="service">
+        <span>🏠</span>
+        تنظيف المنازل
+      </div>
+
+      <div class="service">
+        <span>🧹</span>
+        تنظيف السجاد والموكيت
+      </div>
+
+      <div class="service">
+        <span>🪟</span>
+        تنظيف الستائر
+      </div>
+
+      <div class="service">
+        <span>🚰</span>
+        تنظيف وتعقيم الخزانات
+      </div>
+
+      <div class="service">
+        <span>✨</span>
+        التعقيم ومكافحة الحشرات
+      </div>
+    </section>
+
+    <section class="contact-section">
+      <h2>للحجز والاستفسار</h2>
+      <p>اختار طريقة التواصل المناسبة لك.</p>
+
+      <a
+        id="whatsappButton"
+        class="contact-btn whatsapp"
+        href="https://wa.me/971527008683"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        تواصل معنا عبر واتساب
+      </a>
+
+      <a
+        id="callButton"
+        class="contact-btn phone"
+        href="tel:+971527008683"
+      >
+        اتصل بنا الآن
+      </a>
+    </section>
+  </main>
+
+  <footer>
+    <p>الغزال كلين — خدمات التنظيف في الإمارات</p>
+    <p>نسعد بخدمتكم والتواصل معكم.</p>
+  </footer>
+
+  <!-- Track contact button clicks -->
+  <script>
+  (function () {
+    function trackContact(buttonId, contactType) {
+      var button = document.getElementById(buttonId);
+
+      if (!button) return;
+
+      button.addEventListener("click", function () {
+        if (typeof window.ttq !== "undefined") {
+          try {
+            window.ttq.track("Contact", {
+              content_name: contactType
+            });
+
+            console.log("TikTok Contact event requested:", contactType);
+          } catch (error) {
+            console.error("TikTok tracking error:", error);
+          }
+        } else {
+          console.warn("TikTok Pixel is not available.");
+        }
+      });
+    }
+
+    trackContact("whatsappButton", "WhatsApp");
+    trackContact("callButton", "Phone");
+  })();
+  </script>
+
+</body>
+</html>
