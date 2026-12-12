@@ -477,23 +477,20 @@ var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n
 
       var navigated = false;
 
-      function openWhatsApp() {
-        if (navigated) return;
-        navigated = true;
-        window.location.href = url;
-      }
+      function trackContact(event, url) {
+  if (event) {
+    event.preventDefault();
+  }
 
-      if (typeof ttq !== "undefined") {
-        try {
-          ttq.track("Contact");
-          setTimeout(openWhatsApp, 500);
-        } catch (error) {
-          openWhatsApp();
-        }
-      } else {
-        openWhatsApp();
-      }
-    }
+  if (typeof ttq !== "undefined") {
+    ttq.track("Contact");
+    setTimeout(function () {
+      window.location.href = url;
+    }, 1000);
+  } else {
+    window.location.href = url;
+  }
+}
   </script>
 
 </body>
