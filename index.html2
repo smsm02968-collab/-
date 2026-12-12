@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0756a5">
+
+  <title>الغزال للتنظيف الشامل ومكافحة الحشرات | الإمارات</title>
+
+  <meta name="description" content="الغزال لخدمات التنظيف الشامل ومكافحة الحشرات في جميع أنحاء الإمارات. تواصل معنا عبر واتساب للحجز والاستفسار.">
+
+  <!-- TikTok Pixel Code Start -->
+  <script>
+  !function (w, d, t) {
+    w.TiktokAnalyticsObject=t;
+    var ttq=w[t]=w[t]||[];
+    ttq.methods=[
+      "page","track","identify","instances","debug","on","off",
+      "once","ready","alias","group","enableCookie",
+      "disableCookie","holdConsent","revokeConsent","grantConsent"
+    ];
+    ttq.setAndDefer=function(t,e){
+      t[e]=function(){
+        t.push([e].concat(Array.prototype.slice.call(arguments,0)))
+      }
+    };
+    for(var i=0;i<ttq.methods.length;i++){
+      ttq.setAndDefer(ttq,ttq.methods[i])
+    }
+    ttq.instance=function(t){
+      for(var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++){
+        ttq.setAndDefer(e,ttq.methods[n])
+      }
+      return e
+    };
+    ttq.load=function(e,n){
+      var r="https://analytics.tiktok.com/i18n/pixel/events.js",
+      o=n&&n.partner;
+      ttq._i=ttq._i||{};
+      ttq._i[e]=[];
+      ttq._i[e]._u=r;
+      ttq._t=ttq._t||{};
+      ttq._t[e]=+new Date;
+      ttq._o=ttq._o||{};
+      ttq._o[e]=n||{};
+      n=document.createElement("script");
+      n.type="text/javascript";
+      n.async=!0;
+      n.src=r+"?sdkid="+e+"&lib="+t;
+      e=document.getElementsByTagName("script")[0];
+      e.parentNode.insertBefore(n,e)
+    };
+
+    ttq.load('DCEOGH3C77U6BB1Q3MKG');
+    ttq.page();
+  }(window, document, 'ttq');
+  </script>
+  <!-- TikTok Pixel Code End -->
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Tahoma, Arial, sans-serif;
+      background: #f5f9ff;
+      color: #18324b;
+      line-height: 1.9;
+    }
+
+    a {
+      text-decoration: none;
+    }
+
+    .container {
+      width: 92%;
+      max-width: 1150px;
+      margin: auto;
+    }
+
+    header {
+      background: #ffffff;
+      border-bottom: 1px solid #e1ecf8;
+      padding: 15px 0;
+    }
+
+    .header-content {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    .logo {
+      color: #0756a5;
+      font-size: 25px;
+      font-weight: bold;
+    }
+
+    .header-phone {
+      color: #0756a5;
+      font-weight: bold;
+      direction: ltr;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #0756a5, #1689dc);
+      color: white;
+      text-align: center;
+      padding: 75px 15px;
+    }
+
+    .hero h1 {
+      font-size: clamp(27px, 5vw, 43px);
+      margin-bottom: 18px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      max-width: 750px;
+      margin: 0 auto 25px;
+    }
+
+    .buttons {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 25px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 25px;
+      border-radius: 9px;
+      font-size: 16px;
+      font-weight: bold;
+      transition: 0.2s;
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .btn-white {
+      background: white;
+      color: #0756a5;
+    }
+
+    .btn-green {
+      background: #168a4a;
+      color: white;
+    }
+
+    .btn-blue {
+      background: #0756a5;
+      color: white;
+    }
+
+    section {
+      padding: 55px 0;
+    }
+
+    .section-title {
+      text-align: center;
+      color: #0756a5;
+      font-size: 30px;
+      margin-bottom: 12px;
+    }
+
+    .section-description {
+      text-align: center;
+      color: #60748a;
+      margin-bottom: 32px;
+      padding: 0 10px;
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .service-card {
+      background: white;
+      border: 1px solid #e1ecf8;
+      border-radius: 15px;
+      padding: 28px 18px;
+      text-align: center;
+      box-shadow: 0 5px 18px rgba(7, 86, 165, 0.06);
+    }
+
+    .service-icon {
+      font-size: 43px;
+      margin-bottom: 8px;
+    }
+
+    .service-card h3 {
+      color: #0756a5;
+      font-size: 20px;
+      margin-bottom: 8px;
+    }
+
+    .service-card p {
+      color: #61758a;
+      font-size: 15px;
+    }
+
+    .about {
+      background: white;
+      text-align: center;
+    }
+
+    .about p {
+      max-width: 800px;
+      margin: auto;
+      color: #52677c;
+      padding: 0 12px;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 15px;
+      margin-top: 30px;
+    }
+
+    .feature {
+      background: #edf5ff;
+      padding: 20px 12px;
+      border-radius: 12px;
+      color: #0756a5;
+      font-weight: bold;
+    }
+
+    .contact-box {
+      background: white;
+      border: 1px solid #e1ecf8;
+      border-radius: 16px;
+      max-width: 700px;
+      margin: auto;
+      padding: 30px 18px;
+      text-align: center;
+    }
+
+    .contact-box p {
+      margin: 10px 0;
+    }
+
+    .phone-number {
+      font-size: 23px;
+      color: #0756a5;
+      font-weight: bold;
+      direction: ltr;
+      display: inline-block;
+    }
+
+    footer {
+      background: #063b70;
+      color: white;
+      text-align: center;
+      padding: 25px 12px 15px;
+    }
+
+    footer p {
+      margin: 5px 0;
+    }
+
+    .made-by {
+      border-top: 1px solid rgba(255,255,255,0.2);
+      margin-top: 20px;
+      padding-top: 14px;
+      font-size: 14px;
+      direction: ltr;
+    }
+
+    .floating-whatsapp {
+      position: fixed;
+      bottom: 20px;
+      left: 20px;
+      z-index: 1000;
+      background: #168a4a;
+      color: white;
+      padding: 12px 18px;
+      border-radius: 50px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+      font-weight: bold;
+    }
+
+    @media (max-width: 750px) {
+      .services {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .features {
+        grid-template-columns: 1fr;
+      }
+
+      .hero {
+        padding: 55px 12px;
+      }
+    }
+
+    @media (max-width: 430px) {
+      .services {
+        grid-template-columns: 1fr;
+      }
+
+      .logo {
+        font-size: 21px;
+      }
+
+      .header-content {
+        justify-content: center;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- رأس الموقع -->
+  <header>
+    <div class="container header-content">
+      <a href="#home" class="logo">الغزال للتنظيف</a>
+
+      <a class="header-phone" href="tel:+971527008683">
+        0527008683
+      </a>
+    </div>
+  </header>
+
+  <!-- الواجهة الرئيسية -->
+  <main>
+    <section class="hero" id="home">
+      <div class="container">
+        <h1>الغزال لخدمات التنظيف الشامل ومكافحة الحشرات</h1>
+
+        <p>
+          نهتم بنظافة منزلك من أول تفصيلة لآخر تفصيلة.
+          خدمات تنظيف شاملة ومكافحة الحشرات في جميع أنحاء الإمارات.
+        </p>
+
+        <div class="buttons">
+          <a
+            class="btn btn-green"
+            href="https://wa.me/971527008683"
+            onclick="trackContact(event, this.href)"
+          >
+            احجز عبر واتساب
+          </a>
+
+          <a class="btn btn-white" href="tel:+971527008683">
+            اتصل بنا
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- الخدمات -->
+    <section id="services">
+      <div class="container">
+        <h2 class="section-title">خدماتنا</h2>
+
+        <p class="section-description">
+          نقدم لك خدمات متنوعة للحفاظ على نظافة منزلك وراحتك.
+        </p>
+
+        <div class="services">
+
+          <article class="service-card">
+            <div class="service-icon">🏠</div>
+            <h3>تنظيف المنازل</h3>
+            <p>تنظيف شامل للمنازل والشقق بأدق التفاصيل.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">🛋️</div>
+            <h3>تنظيف الكنب والمجالس</h3>
+            <p>العناية بالكنب والمجالس للحفاظ على نظافتها.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">🧶</div>
+            <h3>تنظيف السجاد والموكيت</h3>
+            <p>تنظيف السجاد والموكيت والعناية بمظهرهما.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">🪟</div>
+            <h3>تنظيف الستائر</h3>
+            <p>الاهتمام بنظافة الستائر وإزالة الأتربة.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">🚰</div>
+            <h3>تنظيف الخزانات</h3>
+            <p>خدمات تنظيف الخزانات والعناية بنظافتها.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">🛡️</div>
+            <h3>مكافحة الحشرات</h3>
+            <p>خدمات مكافحة الحشرات للمنازل والمباني.</p>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon">✨</div>
+            <h3>التنظيف والتعقيم</h3>
+            <p>خدمات النظافة والتعقيم للمساعدة في الحفاظ على بيئة نظيفة.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- من نحن -->
+    <section class="about" id="about">
+      <div class="container">
+        <h2 class="section-title">لماذا تختار الغزال؟</h2>
+
+        <p>
+          نسعى لتقديم خدمات تنظيف شاملة ومكافحة الحشرات
+          في جميع أنحاء الإمارات، مع الاهتمام بالتفاصيل
+          واحتياجات كل عميل.
+        </p>
+
+        <div class="features">
+          <div class="feature">✓ خدمات متنوعة</div>
+          <div class="feature">✓ سهولة التواصل والحجز</div>
+          <div class="feature">✓ خدمة في أنحاء الإمارات</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- التواصل -->
+    <section id="contact">
+      <div class="container">
+        <h2 class="section-title">تواصل معنا</h2>
+
+        <p class="section-description">
+          تواصل معنا للاستفسار عن الخدمات وتحديد موعد مناسب.
+        </p>
+
+        <div class="contact-box">
+          <p>رقم الهاتف والواتساب</p>
+
+          <a class="phone-number" href="tel:+971527008683">
+            0527008683
+          </a>
+
+          <div class="buttons">
+            <a
+              class="btn btn-green"
+              href="https://wa.me/971527008683"
+              onclick="trackContact(event, this.href)"
+            >
+              احجز الآن عبر واتساب
+            </a>
+
+            <a class="btn btn-blue" href="tel:+971527008683">
+              اتصال مباشر
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- نهاية الموقع -->
+  <footer>
+    <div class="container">
+      <p>
+        الغزال لخدمات التنظيف الشامل ومكافحة الحشرات
+      </p>
+
+      <p>خدماتنا في جميع أنحاء الإمارات</p>
+
+      <p>للحجز والاستفسار: 0527008683</p>
+
+      <p class="made-by">Made by Yasmeen</p>
+    </div>
+  </footer>
+
+  <!-- زر واتساب ثابت -->
+  <a
+    class="floating-whatsapp"
+    href="https://wa.me/971527008683"
+    onclick="trackContact(event, this.href)"
+    aria-label="تواصل معنا عبر واتساب"
+  >
+    واتساب
+  </a>
+
+  <!-- تسجيل حدث الضغط على واتساب في TikTok -->
+  <script>
+    function trackContact(event, url) {
+      event.preventDefault();
+
+      var navigated = false;
+
+      function openWhatsApp() {
+        if (navigated) return;
+        navigated = true;
+        window.location.href = url;
+      }
+
+      if (typeof ttq !== "undefined") {
+        try {
+          ttq.track("Contact");
+          setTimeout(openWhatsApp, 500);
+        } catch (error) {
+          openWhatsApp();
+        }
+      } else {
+        openWhatsApp();
+      }
+    }
+  </script>
+
+</body>
+</html>
