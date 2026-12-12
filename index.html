@@ -255,7 +255,23 @@ footer p {
 }
 </style>
 </head>
+<script>
+document.querySelectorAll('a[href*="wa.me"]').forEach(function(link) {
+  link.addEventListener('click', function(e) {
+    if (typeof ttq !== 'undefined') {
+      e.preventDefault();
 
+      var url = this.href;
+
+      ttq.track('Contact');
+
+      setTimeout(function() {
+        window.location.href = url;
+      }, 700);
+    }
+  });
+});
+</script>
 <body>
 
 <header>
