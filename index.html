@@ -77,6 +77,7 @@
     .contact p { color: #e0f0e4; }
     footer { background: #10472e; color: white; text-align: center; padding: 20px; font-size: 13px; }
     .float-wa { position: fixed; bottom: 18px; left: 18px; z-index: 10; background: #20b960; color: white; border-radius: 50px; padding: 12px 17px; font-weight: bold; box-shadow: 0 4px 14px #0002; }
+
     @media(max-width:700px) {
       header { padding: 14px 5%; }
       .brand { font-size: 20px; }
@@ -88,11 +89,14 @@
       .service { padding: 18px 10px; }
       .service h3 { font-size: 16px; }
     }
-    @media(max-width:380px) { .services { grid-template-columns: 1fr; } }
+    @media(max-width:380px) {
+      .services { grid-template-columns: 1fr; }
+    }
   </style>
 </head>
 <body>
   <div class="top">الغزال كلين — خدمات التنظيف في الإمارات</div>
+
   <header>
     <div class="brand">الغزال كلين<small>لخدمات التنظيف والعناية بالمنازل</small></div>
     <a class="btn green track-contact" data-method="phone" href="tel:+971527008683">📞 اتصل بنا</a>
@@ -103,16 +107,26 @@
       <div>
         <h1>بيتك نظيف وراحتك تهمنا 🌿</h1>
         <p>مع الغزال كلين، اهتمي بنظافة بيتك مع خدمات تنظيف تساعدك تستمتعي بمكان أنظف وأجمل. تواصلي معنا واحجزي الخدمة المناسبة ليكي.</p>
+
         <div class="actions">
-          <a class="btn whatsapp track-contact" data-method="whatsapp" href="https://wa.me/971527008683" target="_blank" rel="noopener">تواصلي معنا واتساب</a>
+          <a class="btn whatsapp track-contact"
+             data-method="whatsapp"
+             href="https://wa.me/971527008683?text=%D8%A3%D9%87%D9%84%D9%8B%D8%A7%20%D8%A8%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%AD%D8%AC%D8%B2%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%AA%D9%86%D8%B8%D9%8A%D9%81%21"
+             target="_blank" rel="noopener">تواصلي معنا واتساب</a>
+
           <a class="btn green" href="#services">اكتشفي خدماتنا</a>
         </div>
       </div>
+
       <div class="hero-art" aria-label="أدوات تنظيف">🧹 🫧 🏡</div>
     </div>
 
     <section id="services">
-      <div class="heading"><h2>خدماتنا</h2><p>اختاري الخدمة اللي محتاجاها وتواصلي معانا للحجز.</p></div>
+      <div class="heading">
+        <h2>خدماتنا</h2>
+        <p>اختاري الخدمة اللي محتاجاها وتواصلي معانا للحجز.</p>
+      </div>
+
       <div class="services">
         <div class="service"><div class="emoji">🏠</div><h3>تنظيف المنازل</h3><p>لبيت مرتب ونظيف ومريح.</p></div>
         <div class="service"><div class="emoji">🛋️</div><h3>تنظيف الكنب والمجالس</h3><p>عناية بالأثاث والمجالس.</p></div>
@@ -124,20 +138,37 @@
     </section>
 
     <section class="why">
-      <div class="heading"><h2>ليه تختاري الغزال كلين؟</h2><p>نهتم براحتك ونساعدك تختاري الخدمة المناسبة.</p></div>
-      <div class="features"><div class="feature">✨ اهتمام بالتفاصيل</div><div class="feature">🏡 خدمات للمنازل</div><div class="feature">📱 سهولة التواصل والحجز</div></div>
+      <div class="heading">
+        <h2>ليه تختاري الغزال كلين؟</h2>
+        <p>نهتم براحتك ونساعدك تختاري الخدمة المناسبة.</p>
+      </div>
+      <div class="features">
+        <div class="feature">✨ اهتمام بالتفاصيل</div>
+        <div class="feature">🏡 خدمات للمنازل</div>
+        <div class="feature">📱 سهولة التواصل والحجز</div>
+      </div>
     </section>
 
     <section class="contact" id="contact">
-      <h2>جاهزين نساعدك ❤️</h2><p>ابعتيلنا على واتساب لمعرفة الأسعار وتحديد موعد الخدمة.</p>
-      <a class="btn whatsapp track-contact" data-method="whatsapp" href="https://wa.me/971527008683" target="_blank" rel="noopener">احجزي خدمتك على واتساب</a>
+      <h2>جاهزين نساعدك ❤️</h2>
+      <p>ابعتيلنا على واتساب لمعرفة الأسعار وتحديد موعد الخدمة.</p>
+
+      <a class="btn whatsapp track-contact"
+         data-method="whatsapp"
+         href="https://wa.me/971527008683?text=%D8%A3%D9%87%D9%84%D9%8B%D8%A7%20%D8%A8%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%AD%D8%AC%D8%B2%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%AA%D9%86%D8%B8%D9%8A%D9%81%21"
+         target="_blank" rel="noopener">احجزي خدمتك على واتساب</a>
+
       <p>أو اتصلي على: +971 52 700 8683</p>
       <a class="btn track-contact" data-method="phone" style="background:white;color:#155d38" href="tel:+971527008683">اتصال مباشر</a>
     </section>
   </main>
 
   <footer>© الغزال كلين — جميع الحقوق محفوظة</footer>
-  <a class="float-wa track-contact" data-method="whatsapp" href="https://wa.me/971527008683" target="_blank" rel="noopener">واتساب 💬</a>
+
+  <a class="float-wa track-contact"
+     data-method="whatsapp"
+     href="https://wa.me/971527008683?text=%D8%A3%D9%87%D9%84%D9%8B%D8%A7%20%D8%A8%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%AD%D8%AC%D8%B2%20%D8%AE%D8%AF%D9%85%D8%A9%20%D8%AA%D9%86%D8%B8%D9%8A%D9%81%21"
+     target="_blank" rel="noopener">واتساب 💬</a>
 
   <script>
     /*
@@ -149,6 +180,7 @@
     document.querySelectorAll('a.track-contact').forEach(function(link) {
       link.addEventListener('click', function() {
         var method = link.dataset.method;
+
         if (window.ttq && typeof window.ttq.track === 'function') {
           window.ttq.track('Contact', { contact_method: method });
           window.ttq.track('ClickButton', {
